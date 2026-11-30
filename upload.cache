@@ -10,7 +10,7 @@
 /Chef/GradeEffect/Cgrade.dds.zip|c342fc8dfcdac52923c6f7f5a8ad6bea
 /Chef/GradeEffect/Dgrade.dds.zip|3678e4cb925840385db2a638657abce5
 /Chef/ItemEffectList.txt.zip|d2bd29488f32b595dc41df37cd3ae8a3
-/DataTable/Character.edf.zip|16dcfb19a7a8ce43f0728cfba0260dc7
+/DataTable/Character.edf.zip|a5c9cd1ad84a289aa70f15bd062d6b61
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
 /DataTable/Item.edf.zip|0e942501cd1c15383992817ff95039de
 /DataTable/ItemCash.edf.zip|596394a1adbe9a1135ba0847e392f7ee
@@ -23,7 +23,7 @@
 /DataTable/PlayerCharacter.edf.zip|acd535312355dd45626b0e564415430f
 /DataTable/Quest.edf.zip|05cb726f75df88169b659425fe326478
 /DataTable/Resource.edf.zip|af506d42095791371a0ee3a0cba38222
-/DataTable/SkillForce.edf.zip|6ffec638038dde610fa37a0463c7ebf0
+/DataTable/SkillForce.edf.zip|9d7e192f8ef27969fb291926e5121606
 /DataTable/Store.edf.zip|b2455d0e72e7559f0f98fef3d2cb7048
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
 /DataTable/en-gb/KeyMap_NKM.dat.zip|d589867efd0823e5bab90af31fae5674
@@ -37,7 +37,7 @@
 /DataTable/en-gb/NDMsgEvent.edf.zip|d365120797d2c450a88460b751a1537c
 /DataTable/en-gb/NDMsgMonster.edf.zip|e0796e1657f0f5c666f5323932743c34
 /DataTable/en-gb/NDQuest.edf.zip|96721ff695696e0d84d72722ac022f0a
-/DataTable/en-gb/NDSkillForce.edf.zip|bcac530a4c350a678c3f2226da139015
+/DataTable/en-gb/NDSkillForce.edf.zip|9be65fbe01056ea30c388f5d4a702e41
 /DataTable/en-gb/NDStore.edf.zip|e2241d1e3c53a91ef1389b73ffab6a3d
 /Effect/effectfont.dds.zip|4362bc124da1a2bce7e0b95840c6dd8a
 /Item/Armor/Mesh/CORFEMALE_ARMOR_CLOAK_0A8.msh.zip|8a4ee99d329c6b32a1190710efc92682
