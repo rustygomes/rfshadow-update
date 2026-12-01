@@ -12,7 +12,7 @@
 /Chef/ItemEffectList.txt.zip|d2bd29488f32b595dc41df37cd3ae8a3
 /DataTable/Character.edf.zip|6c08e7925b53b4a84ba9d739292120ac
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
-/DataTable/Item.edf.zip|0c74957e0199b431a73c8140e7641b91
+/DataTable/Item.edf.zip|96564d3ff4ef81aec7b943a681a4e4c8
 /DataTable/ItemCash.edf.zip|596394a1adbe9a1135ba0847e392f7ee
 /DataTable/ItemCombine.edf.zip|83905adcba0367a4c90c146107762494
 /DataTable/ItemPremium.edf.zip|76fab819f84a3e4ec699e1a5580ecd0b
@@ -30,9 +30,9 @@
 /DataTable/en-gb/MAPDATA.DAT.zip|ed76337ec79b4efd9011169b0e54bae8
 /DataTable/en-gb/NDCharacter.edf.zip|0a4e9c81f4e61bce2219de44226010fe
 /DataTable/en-gb/NDEventShip.edf.zip|a648e0c522daa9abe903793255e9fb33
-/DataTable/en-gb/NDItem.edf.zip|d236dcdc5b87c1ce50687bd01d07f232
+/DataTable/en-gb/NDItem.edf.zip|67ef74103607b8b29790151261dfe0fd
 /DataTable/en-gb/NDItemCash.edf.zip|cac4e9de768faaa074b41617103ff823
-/DataTable/en-gb/NDLanguage.edf.zip|10bf9f6b20063dc5bc91e6f29493c6b5
+/DataTable/en-gb/NDLanguage.edf.zip|d84950664fa768d33f1ee723334f9d22
 /DataTable/en-gb/NDMap.edf.zip|9f148c847cf1c5a19d40c24be4b4444d
 /DataTable/en-gb/NDMsgEvent.edf.zip|d365120797d2c450a88460b751a1537c
 /DataTable/en-gb/NDMsgMonster.edf.zip|e0796e1657f0f5c666f5323932743c34
@@ -893,5 +893,5 @@
 /SpriteImage/common/Loading/ARENA3.dds.zip|334e8f06d635de6cb98fe3a235cc4c54
 /SpriteImage/common/Loading/CORA2.dds.zip|e53216ee680e44747c781a03b1e99199
 /SpriteImage/common/Mods.spr.zip|3c3193d50c247487a95f9f32f149f39f
-/SpriteImage/common/item.spr.zip|d5b5d8aa26f7c74ec0d3b7de69f28e62
+/SpriteImage/common/item.spr.zip|9dc6999586c46702232f148b85fee420
 /SpriteImage/common/unitparts.spr.zip|e34778124905fe7ff37c9354f93563c3
