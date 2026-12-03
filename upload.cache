@@ -12,7 +12,7 @@
 /Chef/ItemEffectList.txt.zip|d2bd29488f32b595dc41df37cd3ae8a3
 /DataTable/Character.edf.zip|fee5fd6a28679b16be57cac3cad2181b
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
-/DataTable/Item.edf.zip|eff5a24eb5d428852fe09d409d764bfa
+/DataTable/Item.edf.zip|90a17a01fc28c96bdeca6f2b7db85c22
 /DataTable/ItemCash.edf.zip|596394a1adbe9a1135ba0847e392f7ee
 /DataTable/ItemCombine.edf.zip|aa8878b10ee440d59a8d6c4e44e7d8ba
 /DataTable/ItemPremium.edf.zip|76fab819f84a3e4ec699e1a5580ecd0b
@@ -893,5 +893,5 @@
 /SpriteImage/common/Loading/ARENA3.dds.zip|334e8f06d635de6cb98fe3a235cc4c54
 /SpriteImage/common/Loading/CORA2.dds.zip|e53216ee680e44747c781a03b1e99199
 /SpriteImage/common/Mods.spr.zip|3c3193d50c247487a95f9f32f149f39f
-/SpriteImage/common/item.spr.zip|f9049914f35059f2ecf2689832305a73
+/SpriteImage/common/item.spr.zip|d6b2286e181385a20eefc40c7c05a255
 /SpriteImage/common/unitparts.spr.zip|e34778124905fe7ff37c9354f93563c3
