@@ -824,10 +824,10 @@
 /Chef/GradeEffect/Cgrade.dds.zip|c342fc8dfcdac52923c6f7f5a8ad6bea
 /Chef/GradeEffect/Dgrade.dds.zip|3678e4cb925840385db2a638657abce5
 /Chef/ItemEffectList.txt.zip|d2bd29488f32b595dc41df37cd3ae8a3
-/DataTable/Character.edf.zip|7e5af9dfdb4e41e1cf41b537ba00176a
+/DataTable/Character.edf.zip|d337312bf82709155fbaf39e4d996cf3
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
-/DataTable/Item.edf.zip|7f8ac008d4ede98f518f31c3672b7523
-/DataTable/ItemCash.edf.zip|4a615a5d5c0976cabb6c406503b10941
+/DataTable/Item.edf.zip|c2e88ed00607c3096ba8261c6f018db7
+/DataTable/ItemCash.edf.zip|79b7ed6c232c36285ea5f4a1a6c43d74
 /DataTable/ItemCombine.edf.zip|a0fd99cb26c00070135d5d9a3e7e2e5b
 /DataTable/ItemPremium.edf.zip|76fab819f84a3e4ec699e1a5580ecd0b
 /DataTable/ItemSetEffect.edf.zip|29259136b81945d7aca6bb7d3cbe9098
@@ -842,10 +842,10 @@
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
 /DataTable/en-gb/KeyMap_NKM.dat.zip|d589867efd0823e5bab90af31fae5674
 /DataTable/en-gb/MAPDATA.DAT.zip|ed76337ec79b4efd9011169b0e54bae8
-/DataTable/en-gb/NDCharacter.edf.zip|d88dfea7a4c602cdf1c0704326436f9b
+/DataTable/en-gb/NDCharacter.edf.zip|f5d982d4b97c551ba2f3568902065594
 /DataTable/en-gb/NDEventShip.edf.zip|20ed3f3cbee3aa022fb2661673539882
-/DataTable/en-gb/NDItem.edf.zip|678d43b052bd7a85bc7b3691e5c78084
-/DataTable/en-gb/NDItemCash.edf.zip|02362d43e5c27c2ab09f335cf9cbaaef
+/DataTable/en-gb/NDItem.edf.zip|6a29e32f22ea92f4f738b84e638019d0
+/DataTable/en-gb/NDItemCash.edf.zip|797104bb5618dd08d91a371aeda6d218
 /DataTable/en-gb/NDLanguage.edf.zip|f894993b9eca5c11a7c78955711d27a1
 /DataTable/en-gb/NDMap.edf.zip|af66a43e7672cefdf2251979fdc89d46
 /DataTable/en-gb/NDMsgEvent.edf.zip|c63503339bcdb419bfcf2068539cafea
@@ -1837,7 +1837,7 @@
 /Map/resources/resources.r3t.zip|e073ad8a7ff92b4a351fa2dfa2ca1bd9
 /Map/resources/resources.r3x.zip|c8cf65a6b14190fe651b0bf88cfab2e7
 /Map/resources/resourcesLgt.r3t.zip|383301faab59e116e83dd0550d89664b
-/RFShadowLauncher.exe.zip|e1b4155214fe3914f50b5f527388609b
+/RFShadowLauncher.exe.zip|ed6e678cdbe8652fea748dff5f9a0f98
 /RF_Online.bin.zip|d2a7fd0a04f1c095b6d77598e355510e
 /Snooper.dll.zip|a5aaf35d14abad1b7b6bfbcd1ab84ddd
 /Snooper/enchant.dat.zip|7f58d4cd2d3870d69b52a6805e9a5231
@@ -1860,5 +1860,5 @@
 /SpriteImage/common/Loading/ARENA3.dds.zip|334e8f06d635de6cb98fe3a235cc4c54
 /SpriteImage/common/Loading/CORA2.dds.zip|e53216ee680e44747c781a03b1e99199
 /SpriteImage/common/Mods.spr.zip|3c3193d50c247487a95f9f32f149f39f
-/SpriteImage/common/item.spr.zip|5bad504629905dcbc0bc929d953cb5e1
+/SpriteImage/common/item.spr.zip|fc43b16fbe4dbde083c392b29ef35323
 /SpriteImage/common/unitparts.spr.zip|e34778124905fe7ff37c9354f93563c3
