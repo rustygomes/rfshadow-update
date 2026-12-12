@@ -824,7 +824,7 @@
 /Chef/GradeEffect/Cgrade.dds.zip|c342fc8dfcdac52923c6f7f5a8ad6bea
 /Chef/GradeEffect/Dgrade.dds.zip|3678e4cb925840385db2a638657abce5
 /Chef/ItemEffectList.txt.zip|d2bd29488f32b595dc41df37cd3ae8a3
-/DataTable/Character.edf.zip|d337312bf82709155fbaf39e4d996cf3
+/DataTable/Character.edf.zip|2a36230138fb94e0dc40b7b2c7d54f7d
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
 /DataTable/Item.edf.zip|c2e88ed00607c3096ba8261c6f018db7
 /DataTable/ItemCash.edf.zip|79b7ed6c232c36285ea5f4a1a6c43d74
@@ -842,7 +842,7 @@
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
 /DataTable/en-gb/KeyMap_NKM.dat.zip|d589867efd0823e5bab90af31fae5674
 /DataTable/en-gb/MAPDATA.DAT.zip|ed76337ec79b4efd9011169b0e54bae8
-/DataTable/en-gb/NDCharacter.edf.zip|f5d982d4b97c551ba2f3568902065594
+/DataTable/en-gb/NDCharacter.edf.zip|ff447e40f474b857fecbbbd2e9b4e491
 /DataTable/en-gb/NDEventShip.edf.zip|20ed3f3cbee3aa022fb2661673539882
 /DataTable/en-gb/NDItem.edf.zip|6a29e32f22ea92f4f738b84e638019d0
 /DataTable/en-gb/NDItemCash.edf.zip|797104bb5618dd08d91a371aeda6d218
@@ -1837,7 +1837,7 @@
 /Map/resources/resources.r3t.zip|e073ad8a7ff92b4a351fa2dfa2ca1bd9
 /Map/resources/resources.r3x.zip|c8cf65a6b14190fe651b0bf88cfab2e7
 /Map/resources/resourcesLgt.r3t.zip|383301faab59e116e83dd0550d89664b
-/RFShadowLauncher.exe.zip|ed6e678cdbe8652fea748dff5f9a0f98
+/RFShadowLauncher.exe.zip|fad2457c38a2aa801b8cc40f208e16b4
 /RF_Online.bin.zip|d2a7fd0a04f1c095b6d77598e355510e
 /Snooper.dll.zip|a5aaf35d14abad1b7b6bfbcd1ab84ddd
 /Snooper/enchant.dat.zip|7f58d4cd2d3870d69b52a6805e9a5231
