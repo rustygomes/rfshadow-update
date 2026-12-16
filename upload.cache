@@ -812,6 +812,10 @@
 /Character/Player/Tex/C_A_U_R55FB.DDS.zip|a8b15523f75c015c02057e45dc42d1cb
 /Character/Player/Tex/C_A_U_R55RB.DDS.zip|1df990e8d4790442fbb2fc741ad18d82
 /Character/Player/Tex/C_A_U_R55WB.DDS.zip|7926825b6281946fafd19a0100fea2b3
+/Character/Unit/Bone/BALLISTA.BBX.zip|6fd97692e33b1691ef379b46d2e03c46
+/Character/Unit/Bone/BALLISTA.bn.zip|16fcd8e608bc9135150735a61dd3c95e
+/Character/Unit/Bone/TITAN.BBX.zip|bfa270d8b6ae349ab3ae93ad9016adde
+/Character/Unit/Bone/TITAN.bn.zip|0f7b7a0ae84653f08e65b973040b5c9c
 /Character/Unit/Mesh/CATAPULT_SHOULDER_SN.msh.zip|0e09e547f3baf1990d83ae87cec6be68
 /Character/Unit/Tex/CATAPULT_SHOULDER_139.dds.zip|ff4eedb84740aa2cb83e2cdde1042b84
 /Chef/Eff/skin/Cloak/DSH/Cloak_Cloak_04.EFF.zip|34a6463d5e936575df20a6da62ddaad5
@@ -836,7 +840,7 @@
 /DataTable/MsgEvent.edf.zip|b5c7a6bbedc9a0e6da2c380808e16f62
 /DataTable/PlayerCharacter.edf.zip|acd535312355dd45626b0e564415430f
 /DataTable/Quest.edf.zip|bffca457da6fc9edc8bc1fec2ad973d3
-/DataTable/Resource.edf.zip|d6e8ec4130bb4b40bdb136a2ac13442c
+/DataTable/Resource.edf.zip|be75e011878e61d92abd0e116ad1930d
 /DataTable/SkillForce.edf.zip|ec6a463106e34b5183f1376824eb8382
 /DataTable/Store.edf.zip|06a019824cec07ff15b40e9aa991598b
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
