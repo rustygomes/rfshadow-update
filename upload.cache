@@ -824,9 +824,9 @@
 /Chef/GradeEffect/Cgrade.dds.zip|c342fc8dfcdac52923c6f7f5a8ad6bea
 /Chef/GradeEffect/Dgrade.dds.zip|3678e4cb925840385db2a638657abce5
 /Chef/ItemEffectList.txt.zip|984bd16a072ee9c375466137777ab425
-/DataTable/Character.edf.zip|836270bd1d0af9688638b4ef5e63c14c
+/DataTable/Character.edf.zip|fdeb21530ca92463acd0211438bfdaf7
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
-/DataTable/Item.edf.zip|bffde2b7d1a2ee1e51de64cf95c06b8b
+/DataTable/Item.edf.zip|974d40cfc3b950a69c95d9bb330471e8
 /DataTable/ItemCash.edf.zip|949c07767348f61e12a4f806aca40873
 /DataTable/ItemCombine.edf.zip|0a402fa77f4aaddeaa7aa6cb36c0b580
 /DataTable/ItemPremium.edf.zip|76fab819f84a3e4ec699e1a5580ecd0b
@@ -838,12 +838,12 @@
 /DataTable/Quest.edf.zip|2126412ccd46feb7535edc5cf58795cd
 /DataTable/Resource.edf.zip|69c60e07a22e80a0b400aff57074e4be
 /DataTable/SkillForce.edf.zip|ec6a463106e34b5183f1376824eb8382
-/DataTable/Store.edf.zip|bcaddeed697a17c5dbe73c0cd731b4af
+/DataTable/Store.edf.zip|ee32278a050bc7b923dd0be0f389ad4b
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
 /DataTable/en-gb/MAPDATA.DAT.zip|ed76337ec79b4efd9011169b0e54bae8
-/DataTable/en-gb/NDCharacter.edf.zip|395674eb15a0c2a76e20701a71bfbe2d
+/DataTable/en-gb/NDCharacter.edf.zip|04236099d6130facbd996869f3eed8f0
 /DataTable/en-gb/NDEventShip.edf.zip|20ed3f3cbee3aa022fb2661673539882
-/DataTable/en-gb/NDItem.edf.zip|f2f769be335af3a9ef7dc90704683ce8
+/DataTable/en-gb/NDItem.edf.zip|5e3b8ea1369da67b4caa8b5c3c65e0b1
 /DataTable/en-gb/NDItemCash.edf.zip|ccb089a93e574ac40aedec192d6fb04e
 /DataTable/en-gb/NDLanguage.edf.zip|f894993b9eca5c11a7c78955711d27a1
 /DataTable/en-gb/NDMap.edf.zip|af66a43e7672cefdf2251979fdc89d46
@@ -851,7 +851,7 @@
 /DataTable/en-gb/NDMsgMonster.edf.zip|63a1eb6847666b5c0c4932162e81c4ce
 /DataTable/en-gb/NDQuest.edf.zip|03dfad7eff490f4d2265fb9d6d677449
 /DataTable/en-gb/NDSkillForce.edf.zip|047308ceba182244dc3db4b1af85ab9a
-/DataTable/en-gb/NDStore.edf.zip|37d0565cb775deace3e638d3a384e89b
+/DataTable/en-gb/NDStore.edf.zip|a6a6e91afee370423af6af97da07f3ec
 /Effect/MagicSptList.spt.zip|c844a8e9adfaf7fb97689ddead115919
 /Effect/effectfont.dds.zip|4362bc124da1a2bce7e0b95840c6dd8a
 /Item/Armor/Mesh/CORFEMALE_ARMOR_CLOAK_0A8.msh.zip|8a4ee99d329c6b32a1190710efc92682
