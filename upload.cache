@@ -1839,9 +1839,10 @@
 /RFShadowLauncher.exe.zip|1c60bd0f8e65edc327e12744bc75e281
 /RF_Online.bin.zip|d2a7fd0a04f1c095b6d77598e355510e
 /Snooper.dll.zip|f3a6cbf10e706491f97237ea07f8794e
+/Snooper/effect_ex.dat.zip|b54be1ec5599aab9a02b62ef7f05f53d
 /Snooper/enchant.dat.zip|7f58d4cd2d3870d69b52a6805e9a5231
 /Snooper/enchantexplicit.dat.zip|66ec57ab0e62099871d616155c1e6dc9
-/Snooper/fastcombine.dat.zip|185db10862f7d0d7971ac7bd2b02f135
+/Snooper/fastcombine.dat.zip|af571816858b3b1e9ae76df40f406280
 /Snooper/mod/beacon.ini.zip|5c0a0b5f6f3be4e54b4f919a6c46c3fe
 /Snooper/mod/chat.ini.zip|7472472f072c3296e923aa10a07e340c
 /Snooper/mod/effect_ex.ini.zip|bdba0a48b81642e6fac0cc2062569cf6
@@ -1855,7 +1856,7 @@
 /Snooper/mod/ui_mods.ini.zip|4b01e79f0a3a2b4f02baf8d06333f0ce
 /Snooper/socketitem.dat.zip|f06d046f054c1535b40a192b67188ad2
 /Snooper/transferlimit.dat.zip|ed0cdc32cb332de20da5e88c74c30367
-/Snooper/transmutation.dat.zip|5e9ea1626a440fd7048bdc5917f97b8d
+/Snooper/transmutation.dat.zip|70806a85c0b35579f7425a503dca6062
 /SpriteImage/common/Etc.spr.zip|116e98464ea11af22f0953815a808f09
 /SpriteImage/common/Loading/ARENA3.dds.zip|334e8f06d635de6cb98fe3a235cc4c54
 /SpriteImage/common/Loading/CORA2.dds.zip|e53216ee680e44747c781a03b1e99199
