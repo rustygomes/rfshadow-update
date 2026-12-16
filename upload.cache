@@ -826,7 +826,7 @@
 /Chef/ItemEffectList.txt.zip|984bd16a072ee9c375466137777ab425
 /DataTable/Character.edf.zip|fdeb21530ca92463acd0211438bfdaf7
 /DataTable/EventShip.edf.zip|5dc0555aa81ef95fd118eb93ef303bba
-/DataTable/Item.edf.zip|2957f69ece8257423988dfbd9672e409
+/DataTable/Item.edf.zip|406273726d64455fe161df296b6328d9
 /DataTable/ItemCash.edf.zip|58e5002c85a57fd4f3171c52ddb5529e
 /DataTable/ItemCombine.edf.zip|0a402fa77f4aaddeaa7aa6cb36c0b580
 /DataTable/ItemPremium.edf.zip|76fab819f84a3e4ec699e1a5580ecd0b
@@ -836,14 +836,14 @@
 /DataTable/MsgEvent.edf.zip|b5c7a6bbedc9a0e6da2c380808e16f62
 /DataTable/PlayerCharacter.edf.zip|acd535312355dd45626b0e564415430f
 /DataTable/Quest.edf.zip|bffca457da6fc9edc8bc1fec2ad973d3
-/DataTable/Resource.edf.zip|4c921e7630a5bff9d1ddfbdcfda98373
+/DataTable/Resource.edf.zip|f57eae735551d5f4f136668522f14bbb
 /DataTable/SkillForce.edf.zip|ec6a463106e34b5183f1376824eb8382
 /DataTable/Store.edf.zip|06a019824cec07ff15b40e9aa991598b
 /DataTable/en-gb/KeyMap.dat.zip|8fbea975124908e8ccb7f197c1d6182c
 /DataTable/en-gb/MAPDATA.DAT.zip|ed76337ec79b4efd9011169b0e54bae8
 /DataTable/en-gb/NDCharacter.edf.zip|04236099d6130facbd996869f3eed8f0
 /DataTable/en-gb/NDEventShip.edf.zip|20ed3f3cbee3aa022fb2661673539882
-/DataTable/en-gb/NDItem.edf.zip|721743ff1638d37dd445dc0a9c885c6c
+/DataTable/en-gb/NDItem.edf.zip|b6182012ac43df2efbeedde28cff401e
 /DataTable/en-gb/NDItemCash.edf.zip|22798b66b9262f098f2052d981ce81be
 /DataTable/en-gb/NDLanguage.edf.zip|f894993b9eca5c11a7c78955711d27a1
 /DataTable/en-gb/NDMap.edf.zip|af66a43e7672cefdf2251979fdc89d46
